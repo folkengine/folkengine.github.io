@@ -1,0 +1,42 @@
+baseURL = "https://folkengine.github.io/"
+locale = "en-us"
+title = "The Evil Genie"
+enableRobotsTXT = true
+
+[module]
+  [[module.imports]]
+    path = "github.com/adityatelange/hugo-PaperMod"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  description = "Reflections on a Developer Wrestling with Agentic Coding"
+  defaultTheme = "auto"
+  ShowCodeCopyButtons = true
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+
+  [params.homeInfoParams]
+    Title = "The Evil Genie"
+    Content = "Reflections on a Developer Wrestling with Agentic Coding"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/folkengine"
+
+[menu]
+  [[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 20
+  [[menu.main]]
+    name = "Search"
+    url = "/search/"
+    weight = 30
